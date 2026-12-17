@@ -1,0 +1,8 @@
+{
+  "description": "Hashes of the latest manuscript PDFs used to prepare this package.",
+  "files": [
+    {"name": "RACE_EN.pdf", "sha256": "3e492fa74ed38f8dd7f9fa8eb6159bed384d21f2695b7d8abf3fabaa1a1e63f4"},
+    {"name": "RACE_CN.pdf", "sha256": "fa5a1197cabfbc775ef9ceef8bcbab0c612cdb4ce90b57b53f438505aac6c325"}
+  ],
+  "note": "The PDFs are not bundled in this supplemental attachment; the hashes identify the manuscript snapshot supplied by the authors."
+}

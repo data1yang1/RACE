@@ -1,0 +1,8 @@
+{
+  "gain_only_control": "adds candidate gain without an explicit removal-loss term",
+  "direct_net_control": "predicts a direct net edit value",
+  "dual_head_control": "predicts gain and removal loss with separate heads",
+  "one_hop_vs_deeper_text": "matches per-query scoring slots within the frozen comparison",
+  "graph_depth_controls": "reported as paired aggregate controls; path budgets are not combined across panels",
+  "threshold_selection": "development-only, frozen before evaluation labels are read"
+}

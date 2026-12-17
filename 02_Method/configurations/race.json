@@ -1,0 +1,15 @@
+{
+  "name": "RACE",
+  "output_budget_tokens": 4096,
+  "maximum_passages": 10,
+  "candidate_sources": ["text_reference", "query_local_one_hop", "query_local_two_hop"],
+  "text_candidate_limit": 20,
+  "dense_candidate_limit": 40,
+  "graph_candidate_limit": 40,
+  "challenger_limit": 8,
+  "maximum_editor_actions": 1,
+  "editor": "risk-aware net utility",
+  "gate": "conditional downstream-edit utility",
+  "strict_threshold": true,
+  "note": "This is the frozen evaluation configuration summary; it is not a complete retrieval-engine rebuild specification."
+}

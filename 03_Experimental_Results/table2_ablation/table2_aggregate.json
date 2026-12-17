@@ -1,0 +1,30 @@
+{
+  "table": "Table 2",
+  "panel_A": {
+    "columns": ["All@10 HotpotQA", "All@10 2Wiki", "All@10 MuSiQue", "additional_CE_scores"],
+    "rows": {
+      "RACE": [69.70, 41.45, 28.50, 165371],
+      "Gain-only": [68.25, 40.30, 27.80, 165371],
+      "Direct-net (continuation-only)": [69.90, 41.45, 28.50, 165371],
+      "No cost penalty (lambda=0)": [70.25, 41.75, 28.75, 174269],
+      "Gate features masked": [70.30, 41.90, 28.90, 181140],
+      "Query-local one-hop edges disabled": [59.40, 32.85, 25.80, 106949]
+    }
+  },
+  "panel_B": {
+    "unit": "percentage points",
+    "rows": {
+      "Add 2-hop to 1-hop": {"before": 41.92, "after": 41.62, "difference": -0.300, "ci95": [-0.467, -0.133]},
+      "Add 3-hop to 1+2-hop": {"before": 41.73, "after": 41.72, "difference": -0.017, "ci95": [-0.050, 0.000]}
+    }
+  },
+  "panel_C": {
+    "unit": "percentage points",
+    "rows": {
+      "HotpotQA": {"one_hop": 65.90, "deeper_text": 60.80, "difference": 5.100, "ci95": [3.950, 6.300]},
+      "2WikiMultiHopQA": {"one_hop": 36.15, "deeper_text": 33.20, "difference": 2.950, "ci95": [2.100, 3.801]},
+      "MuSiQue": {"one_hop": 27.60, "deeper_text": 27.40, "difference": 0.200, "ci95": [-0.600, 1.050]},
+      "pooled": {"one_hop": 43.22, "deeper_text": 40.47, "difference": 2.750, "ci95": [2.183, 3.333]}
+    }
+  }
+}

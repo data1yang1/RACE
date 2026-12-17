@@ -1,0 +1,6 @@
+artifact,verification_level,entry_point,scope,limitation
+Table 1 aggregate,aggregate,verify_table1.py,all three datasets and nine methods,does not recompute per-query metrics or bootstrap intervals
+Table 2 aggregate,aggregate,verify_table2.py,panels A-C and pooled controls,does not rerun retrieval or labels
+Table 3 aggregate,aggregate,verify_table3.py,panels A-C and displacement counts,does not refit editors or recompute intervals
+Decision core,demonstration,05_Examples/synthetic_example.py,synthetic append/replace arithmetic,not the trained retrieval pipeline
+Paper snapshot,integrity,../paper_snapshot.json,latest manuscript hashes only,hashes are not a provenance signature

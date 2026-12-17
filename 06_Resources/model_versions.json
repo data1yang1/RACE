@@ -1,0 +1,10 @@
+{
+  "verification_models": "none",
+  "manuscript_components": [
+    {"name": "BM25", "status": "not bundled", "reason": "third-party retrieval component"},
+    {"name": "Contriever", "status": "not bundled", "reason": "third-party model and index assets"},
+    {"name": "MiniLM-L6 cross-encoder", "status": "not bundled", "reason": "third-party model weights"},
+    {"name": "GLiNER / relation and entailment components", "status": "not bundled", "reason": "third-party model weights and licensing"}
+  ],
+  "verification_runtime": "Python standard library only; no model download"
+}

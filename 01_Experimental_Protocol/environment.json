@@ -1,0 +1,16 @@
+{
+  "verification_runtime": {
+    "python": ">=3.10",
+    "dependencies": "Python standard library only",
+    "gpu": false,
+    "network": false,
+    "api_credentials": false
+  },
+  "manuscript_evaluation": {
+    "output_budget_tokens": 4096,
+    "maximum_passages": 10,
+    "datasets": ["HotpotQA", "2WikiMultiHopQA", "MuSiQue"],
+    "evaluation_questions": 6000
+  },
+  "note": "The verification runtime is intentionally smaller than the retrieval runtime and does not rebuild the complete retrieval stack."
+}

@@ -1,0 +1,19 @@
+{
+  "manuscript_snapshot": "current 555 paper artifacts",
+  "table1_key_values": {
+    "HotpotQA": {"B_All@10": 59.30, "RACE_All@10": 69.70},
+    "2WikiMultiHopQA": {"B_All@10": 32.80, "RACE_All@10": 41.45},
+    "MuSiQue": {"B_All@10": 25.65, "RACE_All@10": 28.50}
+  },
+  "table2_key_values": {
+    "gain_only_displacement": 150,
+    "direct_net_displacement": 22,
+    "one_hop_vs_deeper_text_pooled_difference": 2.750
+  },
+  "table3_key_values": {
+    "full_pool_direct_net_all10": 46.42,
+    "full_pool_calibrated_ce_all10": 42.77,
+    "one_hop_ce_all10": 43.48
+  },
+  "verification_note": "The attachment checks these aggregate values and the complete aggregate rows in table1_aggregate.json, table2_aggregate.json, and table3_aggregate.json. It does not recreate unavailable per-query records."
+}
